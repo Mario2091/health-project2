@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stand Strong: Your Guide to Combating Cyberbullying</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #fff;
+    }
+    body, html {
+      height: 100%;
+      background: #0a0000; /* deep blackish */
+      overflow-x: hidden;
+    }
+
+    /* Neon Red & Black Gradient Background */
+    body {
+      background: linear-gradient(135deg, #330000, #000000 70%);
+      color: #f33a3a;
+    }
+
+    /* Container for all pages */
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Neon Glowing Headers */
+    h1, h2, h3 {
+      text-shadow:
+        0 0 5px #f33a3a,
+        0 0 10px #ff4d4d,
+        0 0 20px #ff4d4d,
+        0 0 40px #ff0000;
+      color: #ff4444;
+    }
+
+    /* Nav Styles */
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1a0000;
+      border-bottom: 1px solid #440000;
+      margin-bottom: 25px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: #f33a3a;
+      text-decoration: none;
+      padding: 15px 20px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      transition: color 0.3s ease;
+      border-bottom: 3px solid transparent;
+      flex: 1 1 auto;
+      text-align: center;
+      min-width: 120px;
+    }
+    nav a:hover, nav a.active {
+      color: #ff9999;
+      border-bottom: 3px solid #ff4444;
+    }
+
+    /* Page sections */
+    section {
+      display: none;
+      animation: fadeIn 0.8s ease forwards;
+    }
+    section.active {
+      display: block;
+    }
+
+    /* Welcome Screen */
+    #welcome-screen {
+      position: fixed;
+      inset: 0;
+      background: linear-gradient(45deg, #ff0000, #330000);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 2000;
+      color: #fff;
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-shadow:
+        0 0 10px #ff0000,
+        0 0 20px #ff0000,
+        0 0 40px #ff0000;
+      opacity: 1;
+      transition: opacity 1s ease;
+    }
+
+    /* FadeIn Animation */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    /* General Content Styling */
+    p {
+      margin: 15px 0;
+      line-height: 1.6;
+      color: #ffb3b3;
+    }
+
+    img, .icon {
+      max-width: 100%;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 0 15px #ff0000aa;
+    }
+
+    /* Advice Column styling */
+    .advice-question {
+      background: #330000;
+      border-left: 5px solid #ff4444;
+      margin: 20px 0 10px 0;
+      padding: 15px;
+      font-weight: 600;
+      color: #ff6666;
+    }
+    .advice-answer {
+      background: #440000;
+      border-left: 5px solid #ff7777;
+      margin-bottom: 20px;
+      padding: 15px;
+      color: #ff9999;
+    }
+
+    /* Creative Corner: Instagram style posts */
+    .insta-post {
+      background: #330000;
+      margin: 15px 0;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px #ff4444cc;
+      font-style: italic;
+      color: #ffbbbb;
+    }
+
+    /* Reflection Questions */
+    .reflection {
+      background: #220000;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      color: #ff9999;
+      font-weight: 600;
+    }
+
+    /* Resources List */
+    .resources-list {
+      list-style: none;
+      padding-left: 0;
+      color: #ffb3b3;
+    }
+    .resources-list li {
+      margin: 12px 0;
+      font-size: 1.1rem;
+    }
+    .resources-list a {
+      color: #ff6666;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+    .resources-list a:hover {
+      color: #ff9999;
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      nav a {
+        flex: 1 1 100%;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Welcome Screen -->
+  <div id="welcome-screen">Stand Strong: Combating Cyberbullying</div>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home" class="active" data-target="home">Home</a>
+    <a href="#feature" data-target="feature">Feature Article</a>
+    <a href="#advice" data-target="advice">Advice Column</a>
+    <a href="#creative" data-target="creative">Creative Corner</a>
+    <a href="#reflection" data-target="reflection">Personal Reflection</a>
+    <a href="#resources" data-target="resources">Resources & Help</a>
+  </nav>
+
+  <main>
+    <!-- Page 1: Home -->
+    <section id="home" class="active">
+      <h1>Stand Strong: Your Guide to Combating Cyberbullying</h1>
+      <h3>Tackling cyberbullying and online harassment to foster safer digital spaces.</h3>
+      <p><strong>Group Members:</strong> Hussein and Taha</p>
+      <p>Cyberbullying and online harassment affect millions of young people worldwide. Understanding these challenges and knowing how to respond can make a huge difference. This site empowers you with knowledge, advice, and creativity to stand up and stay safe online.</p>
+      <img src="https://cdn-icons-png.flaticon.com/512/4436/4436469.png" alt="Cyberbullying awareness icon" width="200" />
+    </section>
+
+    <!-- Page 2: Feature Article -->
+    <section id="feature">
+      <h2>Why Cyberbullying & Online Harassment Matter</h2>
+      <p>Cyberbullying is the use of digital platforms to intimidate, harass, or humiliate others. It can lead to serious emotional and psychological damage, especially among young people who are still developing self-confidence. With over 59% of teens experiencing some form of cyberbullying, it’s critical to understand and address this issue.</p>
+      <p>According to the Cyberbullying Research Center, victims often feel isolated, depressed, and may even consider self-harm or suicide. Awareness and early intervention are key to stopping the cycle.</p>
+      <ul>
+        <li><strong>Fact 1:</strong> Nearly 60% of youth have been bullied online (Cyberbullying Research Center, 2023).</li>
+        <li><strong>Fact 2:</strong> Girls are more likely than boys to be targets of online harassment (Pew Research Center, 2022).</li>
+      </ul>
+      <img src="https://www.stopbullying.gov/sites/default/files/2022-08/Stop_Bullying_Infographic.png" alt="Cyberbullying infographic" />
+    </section>
+
+    <!-- Page 3: Advice Column -->
+    <section id="advice">
+      <h2>Ask the Stand Strong Team!</h2>
+
+      <div class="advice-question">Dear Stand Strong, I keep getting mean messages on social media and it makes me anxious. What should I do?</div>
+      <div class="advice-answer">Hi! First, don't respond to the mean messages — engaging can sometimes make it worse. Block the person and save evidence by taking screenshots. Tell a trusted adult or report the abuse on the platform. Remember, you’re not alone, and your feelings matter!</div>
+
+      <div class="advice-question">Dear Stand Strong, I feel like I can’t escape online harassment even when I log off. How can I protect my mental health?</div>
+      <div class="advice-answer">Hi! Take regular breaks from social media and engage in offline activities you enjoy. Talk about your feelings with friends or family. Practice self-care like exercise or meditation. Consider adjusting your privacy settings and who can contact you online.</div>
+
+      <div class="advice-question">Dear Stand Strong, How can I support a friend who is being cyberbullied?</div>
+      <div class="advice-answer">Thank you for being a supportive friend! Listen without judgment, encourage them to report the bullying, and stand by them. If you see harmful content, report it too. Your support can make a huge difference in their healing.</div>
+    </section>
+
+    <!-- Page 4: Creative Corner -->
+    <section id="creative">
+      <h2>Creative Corner: Instagram Posts on Cyberbullying Awareness</h2>
+      
+      <div class="insta-post">
+        <p><strong>@StandStrongOfficial</strong></p>
+        <p>“Remember: Words hurt. Think before you type. 💻❤️ #StopCyberbullying #BeKindOnline”</p>
+        <p><em>Like & Share to spread kindness!</em></p>
+      </div>
+
+      <div class="insta-post">
+        <p><strong>@StandStrongOfficial</strong></p>
+        <p>“Taking a break from social media can refresh your mind and protect your mental health. 🌿✨ #DigitalDetox #MentalHealthMatters”</p>
+        <p><em>Tag a friend who needs to hear this!</em></p>
+      </div>
+    </section>
+
+    <!-- Page 5: Personal Reflection -->
+    <section id="reflection">
+      <h2>Personal Reflection</h2>
+
+      <div class="reflection">
+        <strong>What’s one thing I’ve learned about digital wellbeing?</strong>
+        <p>Cyberbullying can seriously affect mental health and it's important to stand up against it.</p>
+      </div>
+      <div class="reflection">
+        <strong>What’s one digital habit I’d like to improve or change?</strong>
+        <p>I want to limit my social media time to avoid negative interactions and protect my wellbeing.</p>
+      </div>
+      <div class="reflection">
+        <strong>How could this change benefit my health and wellbeing?</strong>
+        <p>Reducing screen time will lower anxiety and improve my focus and mood.</p>
+      </div>
+    </section>
+
+    <!-- Page 6: Resources & Help -->
+    <section id="resources">
+      <h2>Resources & Help</h2>
+      <p>If you or someone you know is experiencing cyberbullying or online harassment, here are some valuable resources and organizations that can help:</p>
+      <ul class="resources-list">
+        <li><a href="https://www.stopbullying.gov" target="_blank" rel="noopener noreferrer">StopBullying.gov</a> – Official U.S. government site with tools and advice.</li>
+        <li><a href="https://www.cyberbullying.org" target="_blank" rel="noopener noreferrer">Cyberbullying Research Center</a> – Research, resources, and prevention tips.</li>
+        <li><a href="https://www.childnet.com" target="_blank" rel="noopener noreferrer">Childnet International</a> – Online safety advice for children and parents.</li>
+        <li><a href="https://www.netsmartz.org" target="_blank" rel="noopener noreferrer">NetSmartz</a> – Online safety education for youth and families.</li>
+        <li><a href="https://www.samaritans.org" target="_blank" rel="noopener noreferrer">Samaritans</a> – 24/7 support for those in distress or crisis.</li>
+        <li><a href="https://report.cybercrime.gov" target="_blank" rel="noopener noreferrer">Report Cybercrime</a> – U.S. government portal to report cyber incidents.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    // Welcome screen fadeout after 2 seconds, then show home page
+    window.addEventListener('DOMContentLoaded', () => {
+      const welcomeScreen = document.getElementById('welcome-screen');
+      setTimeout(() => {
+        welcomeScreen.style.opacity = '0';
+        setTimeout(() => {
+          welcomeScreen.style.display = 'none';
+        }, 1000);
+      }, 2000);
+    });
+
+    // Navigation logic to show/hide sections and update active link
+    const navLinks = document.querySelectorAll('nav a');
+    const sections = document.querySelectorAll('main section');
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        const target = link.dataset.target;
+
+        // Remove active from all links
+        navLinks.forEach(l => l.classList.remove('active'));
+        // Add active to clicked
+        link.classList.add('active');
+
+        // Show target section, hide others
+        sections.forEach(sec => {
+          if (sec.id === target) {
+            sec.classList.add('active');
+          } else {
+            sec.classList.remove('active');
+          }
+        });
+
+        // Scroll to top on navigation
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    });
+  </script>
+</body>
+</html>
